@@ -1,6 +1,6 @@
-Images
-Likes
-Commenting on images
-Following & Photo feed
-Bonus: direct messaging
-Bonus: hashtags
+1. Images
+2. Likes
+3. Commenting on images
+4. Following & Photo feed
+5. Bonus: direct messaging
+6. Bonus: hashtags
